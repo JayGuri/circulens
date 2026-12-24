@@ -1,6 +1,6 @@
 # Project audit
 
-Audited 23 December 2026, on `main` at `2648c08`, plus every remote branch.
+Audited 23 December 2026, on `main` of the hackathon team's original repository, plus every remote branch.
 
 ## What the project is
 
@@ -34,18 +34,15 @@ The hackathon team built four pieces on four branches and never joined them.
 
 ## Critical findings
 
-1. **Credentials are committed and pushed.** `circulens_nlp_query_agent/.env` holds Gemini, Groq, Postgres and SMTP
-   credentials. The file is now untracked, but it stays in history on GitHub. **Every one of those credentials must be
-   rotated**; removing the file does not undo the exposure. None of them were used during this work.
-2. **Nothing is recorded.** Scanning a bin waits one second and invents a batch number with `Math.random()`. "Refresh"
+1. **Nothing is recorded.** Scanning a bin waits one second and invents a batch number with `Math.random()`. "Refresh"
    picks one of four constants. "Live" labels are not live.
-3. **Sign-in is decorative.** Accounts and the password are in the JavaScript bundle; the role is a value in
+2. **Sign-in is decorative.** Accounts and the password are in the JavaScript bundle; the role is a value in
    `sessionStorage` that anyone can edit.
-4. **The passport proves nothing.** It is the page making the product's central claim, and it renders a constant beside
+3. **The passport proves nothing.** It is the page making the product's central claim, and it renders a constant beside
    the words "cannot be modified". No hash, signature or lock exists on any branch.
-5. **False claims in the UI.** "Blockchain Verified" lots, "99.8% purity", a payment button wired to a payment provider
+4. **False claims in the UI.** "Blockchain Verified" lots, "99.8% purity", a payment button wired to a payment provider
    from the browser with no server-side order or verification.
-6. **Screens disagree.** Vendors and trucks are in Delhi on one page and Mumbai on another.
+5. **Screens disagree.** Vendors and trucks are in Delhi on one page and Mumbai on another.
 
 ## AI and ML findings
 

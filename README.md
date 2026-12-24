@@ -151,3 +151,10 @@ ai                the original specification
 - WhatsApp is built and tested with signed messages in Meta's format, but has not been connected to a live account.
 - One deployment serves one plant.
 - Carbon factors are indicative and not certified.
+
+## Credits
+
+CircuLens was started at a hackathon by [AgentR04](https://github.com/AgentR04),
+[Ayush Patel](https://github.com/ayushptl1810), Harshil Bhanushali, [Jay Guri](https://github.com/JayGuri) and
+Rutu Mehta. The [project audit](docs/PROJECT_AUDIT.md) describes the pieces the team built and what this version started
+from.
