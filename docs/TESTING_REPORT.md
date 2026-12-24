@@ -3,6 +3,9 @@
 Last run on 24 December 2026, Windows 11, Python 3.12, PostgreSQL 17. Every figure here came from a command
 you can repeat.
 
+GitHub runs the backend, web app and browser tests and builds both container images on every push to `main`. The first
+[run](https://github.com/JayGuri/circulens/actions/runs/51562200528) passed on 24 December 2026, on Ubuntu.
+
 ## Backend
 
 | Check | Command (in `backend/`) | Result |
@@ -150,5 +153,3 @@ A reviewer used every role in the running app and tried to break it. The main pr
   Voice input was not tested.
 - **Other browsers and screen readers.** Only Chromium was used. Safari, Firefox and screen readers were not tried.
 - **Translations.** The Hindi and Marathi wording has not been checked by a native speaker.
-- **CI.** The workflow runs on pull requests and on `main`, and had not run when this was written. Its steps were run by
-  hand.

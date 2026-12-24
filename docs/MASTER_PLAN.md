@@ -72,8 +72,7 @@ event is detected by verification.
 *Accept:* every page checked at 375, 768 and 1440 px, keyboard-operable, no console errors, no serious axe findings.
 
 ### M6 Quality and release
-- [ ] Unit, API, database, model and browser tests in CI (written, and each step passes by hand; it first runs when the
-  pull request is opened)
+- [x] Unit, API, database, model and browser tests in CI
 - [x] Docker image, Compose with PostgreSQL, backup and restore steps
 - [x] README, architecture, testing report
 
