@@ -73,7 +73,13 @@ Run with the limits of Render's free plan, a tenth of a processor and 512 MB of 
 | The overview's data | 0.2 s |
 | Memory in use | 157 MB |
 
-It was run on a laptop with those limits. It has not been deployed to Render.
+Those figures are from a laptop with those limits.
+
+The [live demo](https://circulens-7ndi.onrender.com) runs on Render. On 24 December 2026 these browser tests passed
+against it: every screen on a desktop in light colours and a phone in dark colours (50 checks), the journey from a bin to
+a passport, and the assistant's confirm step. Its first build stalled, because each small prediction started a thread for
+every processor the build machine showed. The image now uses one thread. How long the live demo takes to wake from sleep
+has not been measured.
 
 ## Reading messages
 

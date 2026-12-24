@@ -6,6 +6,9 @@ Recycled plastic and metal pass through many hands. Weights are written on paper
 a buyer has only the seller's word for where a bale came from. CircuLens records each hand-over as it happens, points
 out weights that do not add up, and gives every sold batch a passport that anyone can check in their own browser.
 
+**[Open the live demo](https://circulens-7ndi.onrender.com)**, then choose one of the people on the sign-in page. It sleeps
+when nobody is using it, so the first page can take about a minute.
+
 ![The landing page: a strapped bale of PET bottles with its tag](docs/screenshots/landing.png)
 
 | Where every kilogram went | A passport that catches a forged weight |
@@ -16,7 +19,7 @@ out weights that do not add up, and gives every sold batch a passport that anyon
 
 It began as a hackathon project in four unconnected pieces. This version is one working product.
 
-## Try it
+## Run it yourself
 
 You need Python 3.12 or newer and Node 20.19 or newer.
 
