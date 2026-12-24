@@ -10,8 +10,10 @@ COPY frontend/ ./
 RUN npm run build
 
 FROM python:3.12-slim AS app
+# One thread for the models. They are tiny, and on a host that shows many processors but allows little
+# CPU time, waiting for the other threads made each prediction about 200 times slower.
 ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 \
-    CIRCULENS_DATA_DIR=/data CIRCULENS_STATIC_DIR=/srv/web
+    CIRCULENS_DATA_DIR=/data CIRCULENS_STATIC_DIR=/srv/web OMP_NUM_THREADS=1
 WORKDIR /srv/backend
 COPY backend/requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt && python -m compileall -q /usr/local/lib/python3.12
